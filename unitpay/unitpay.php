@@ -347,6 +347,8 @@ function woocommerce_unitpay()
             ksort($params);
             unset($params['sign']);
             unset($params['signature']);
+            // Иначе params[PHP_INT_MAX] не даст array_push добавить секрет в подпись (PHP 7)
+            unset($params[PHP_INT_MAX]);
             array_push($params, $secretKey);
             array_unshift($params, $method);
 
