@@ -2,7 +2,7 @@
 /*
   Plugin Name: Unitpay
   Description: Unitpay Plugin for WooCommerce
-  Version: 2.1.1
+  Version: 2.1.2
  */
 if (!defined('ABSPATH')) {
     exit;
