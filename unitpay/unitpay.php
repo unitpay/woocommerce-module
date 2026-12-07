@@ -347,6 +347,7 @@ function woocommerce_unitpay()
             ksort($params);
             unset($params['sign']);
             unset($params['signature']);
+            unset($params[PHP_INT_MAX]);
             array_push($params, $secretKey);
             array_unshift($params, $method);
 
